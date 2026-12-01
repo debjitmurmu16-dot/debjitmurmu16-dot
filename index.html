@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Debjit Murmu | Developer & Web Designer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F6F7FC;--fg:#14173A;--muted:#515676;--brand:#2440E0;--on-brand:#FFFFFF;--accent:#FFB400;--card:#FFFFFF;--line:#D9DCF0;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0F1226;--fg:#ECEEFF;--muted:#A3A8CC;--brand:#5B73FF;--card:#171B38;--line:#2B3060;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0F1226;--fg:#ECEEFF;--muted:#A3A8CC;--brand:#5B73FF;--card:#171B38;--line:#2B3060;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:"Bricolage Grotesque",system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.6;font-size:17px}
+a{color:inherit}
+a:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.wrap{max-width:760px;margin:0 auto;padding:0 22px}
+.hero{background:#2440E0;color:#fff;padding:56px 0 64px;border-bottom:8px solid var(--accent)}
+.bar{display:flex;align-items:center;gap:10px;background:rgba(255,255,255,.14);border-radius:999px;padding:8px 16px;font-size:14px;width:fit-content;max-width:100%;margin-bottom:40px}
+.bar i{width:9px;height:9px;border-radius:50%;background:var(--accent);flex:none}
+h1{font-size:clamp(46px,13vw,92px);line-height:.95;margin:0 0 20px;font-weight:800;letter-spacing:-.03em}
+.roles{font-size:18px;opacity:.92;margin:0 0 10px}
+.motto{font-size:22px;font-weight:600;margin:0}
+section{padding:46px 0 0}
+h2{font-size:28px;margin:0 0 18px;letter-spacing:-.01em}
+p{margin:0 0 14px}
+.project{display:block;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;margin-bottom:14px;text-decoration:none}
+.project:hover{border-color:var(--brand)}
+.project h3{margin:0 0 6px;font-size:20px}
+.project p{color:var(--muted);margin:0 0 10px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 12px;padding:0;list-style:none}
+.tags li{font-size:14px;border:1px solid var(--line);border-radius:6px;padding:2px 10px}
+.go{color:var(--brand);font-weight:600;font-size:15px}
+.initiative{border-left:5px solid var(--accent);padding:4px 0 4px 16px;margin-bottom:16px}
+.initiative b{font-size:19px}
+.skills{display:flex;flex-wrap:wrap;gap:10px;padding:0;margin:0;list-style:none}
+.skills li{background:var(--brand);color:var(--on-brand);border-radius:999px;padding:6px 16px;font-size:15px;font-weight:600}
+footer{margin-top:56px;padding:34px 0 40px;border-top:1px solid var(--line);text-align:center}
+footer p{font-size:20px;font-weight:600;margin:0}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <div class="bar"><i></i>debjit murmu / portfolio</div>
+    <h1>Debjit Murmu</h1>
+    <p class="roles">Young Developer, AI Enthusiast, Web Designer, Entrepreneur</p>
+    <p class="motto">Building Ideas Into Reality.</p>
+  </div>
+</header>
+<main class="wrap">
+  <section>
+    <h2>About</h2>
+    <p>I’m a young technology enthusiast and aspiring developer from West Bengal, India. I enjoy creating modern websites, exploring Artificial Intelligence, designing digital experiences, and turning creative ideas into practical projects.</p>
+  </section>
+  <section>
+    <h2>Featured projects</h2>
+    <a class="project" href="https://alor-dishari-english-tuition-1.ai.studio" target="_blank" rel="noopener">
+      <h3>ALOR DISHARI – English Tuition</h3>
+      <p>An educational platform that connects students and teachers with digital learning facilities.</p>
+      <ul class="tags"><li>Website development</li><li>Educational management</li><li>Student learning platform</li></ul>
+      <span class="go">Open live website</span>
+    </a>
+    <a class="project" href="https://aistudio.google.com/u/3/apps/27392a78-016c-4568-bfa3-c8c569c1a9ad?showPreview=true" target="_blank" rel="noopener">
+      <h3>Google AI Studio – Application Project</h3>
+      <p>An AI-powered application built with Google AI Studio.</p>
+      <span class="go">Open project preview</span>
+    </a>
+    <a class="project" href="https://share.google/OEVhnTkE8QH2DBJxN" target="_blank" rel="noopener">
+      <h3>Additional project resource</h3>
+      <span class="go">Open resource</span>
+    </a>
+  </section>
+  <section>
+    <h2>My own initiatives</h2>
+    <div class="initiative"><b>DEB WEB</b><br>Building a vision for a complete internet ecosystem.</div>
+    <div class="initiative"><b>CREATIFY AI</b><br>Exploring AI-powered creative technology.</div>
+  </section>
+  <section>
+    <h2>Skills and interests</h2>
+    <ul class="skills">
+      <li>Web development</li><li>AI tools and prompt engineering</li><li>UI/UX design</li><li>App development</li><li>Google AI Studio</li><li>Creative problem solving</li>
+    </ul>
+  </section>
+  <section>
+    <h2>My mission</h2>
+    <p>To learn, innovate, build meaningful technology, and create digital solutions that make a difference.</p>
+  </section>
+  <footer><p>Dream big. Think different. Build beyond limits.</p></footer>
+</main>
+</body>
+</html>
